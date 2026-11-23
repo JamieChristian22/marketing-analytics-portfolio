@@ -17,6 +17,8 @@
 
 </div>
 
+**💜 Support marketing-analytics projects:** [Become a GitHub Sponsor](https://github.com/sponsors/JamieChristian22) to help maintain public dashboards, documented analysis, data-quality checks, and reproducible educational examples. Sponsorship is voluntary and does not influence analytical findings.
+
 ---
 
 ## Recruiter quick start: six marketing analytics projects
